@@ -49,6 +49,7 @@ AI Labs is a biweekly AI topic sharing and discussion group.
 - [[entities/people/john]] — Person: John
 - [[entities/people/kalsen]] — Person: Kalsen
 - [[entities/people/kevin]] — Person: Kevin
+- [[entities/people/suin]] — Person: suin
 - [[entities/people/ulaulareyo]] — Person: ulaulareyo
 - [[entities/people/yuil]] — Person: Yuil
 - [[entities/services/aside]] — Service: Aside
